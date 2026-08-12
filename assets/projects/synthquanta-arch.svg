@@ -1,0 +1,103 @@
+<svg viewBox="0 0 700 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @keyframes flowDown {
+        0% { transform: translateY(-515px); }
+        100% { transform: translateY(510px); }
+      }
+      @keyframes pulseBright {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 1; }
+      }
+      .packet { animation: flowDown 5s ease-in-out infinite; }
+      .bright { animation: pulseBright 2.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="700" height="600" fill="#050508"/>
+
+  <text x="350" y="25" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#10b981" text-anchor="middle">
+    SYNTHQUANTA
+  </text>
+  <text x="350" y="45" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">
+    AI Research Engineering & Model Serving Runtime
+  </text>
+
+  <!-- Main flow -->
+  <line x1="350" y1="70" x2="350" y2="580" stroke="#1e1e30" stroke-width="2"/>
+
+  <!-- RAW DATA -->
+  <rect x="280" y="70" width="140" height="50" rx="6" fill="#0c0c14" stroke="#10b981" stroke-width="2"/>
+  <text x="350" y="100" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">RAW DATA</text>
+
+  <line x1="350" y1="120" x2="350" y2="150" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,150 345,140 355,140" fill="#1e1e30"/>
+
+  <!-- FAULT INJECTION (6-box grid) -->
+  <text x="350" y="170" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#8888aa" text-anchor="middle">FAULT INJECTION</text>
+
+  <rect x="80" y="180" width="90" height="40" rx="4" fill="#0c0c14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="125" y="205" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10b981" text-anchor="middle">NOISE</text>
+
+  <rect x="190" y="180" width="90" height="40" rx="4" fill="#0c0c14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="235" y="205" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10b981" text-anchor="middle">DRIFT</text>
+
+  <rect x="300" y="180" width="90" height="40" rx="4" fill="#0c0c14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="345" y="205" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10b981" text-anchor="middle">DROPOUT</text>
+
+  <rect x="410" y="180" width="90" height="40" rx="4" fill="#0c0c14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="455" y="205" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10b981" text-anchor="middle">CLIPPING</text>
+
+  <rect x="80" y="230" width="90" height="40" rx="4" fill="#0c0c14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="125" y="255" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10b981" text-anchor="middle">TIMESTAMP</text>
+
+  <rect x="190" y="230" width="90" height="40" rx="4" fill="#0c0c14" stroke="#10b981" stroke-width="1.5"/>
+  <text x="235" y="255" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="10" font-weight="700" fill="#10b981" text-anchor="middle">JITTER</text>
+
+  <line x1="350" y1="270" x2="350" y2="300" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,300 345,290 355,290" fill="#1e1e30"/>
+
+  <!-- LoRA / QLoRA -->
+  <rect x="280" y="300" width="140" height="50" rx="6" fill="#0c0c14" stroke="#10b981" stroke-width="2"/>
+  <text x="350" y="325" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">LoRA / QLoRA</text>
+
+  <line x1="350" y1="350" x2="350" y2="380" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,380 345,370 355,370" fill="#1e1e30"/>
+
+  <!-- ROBUSTNESS EVALUATION -->
+  <rect x="280" y="380" width="140" height="50" rx="6" fill="#0c0c14" stroke="#10b981" stroke-width="2"/>
+  <text x="350" y="405" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">ROBUSTNESS</text>
+
+  <line x1="350" y1="430" x2="350" y2="460" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,460 345,450 355,450" fill="#1e1e30"/>
+
+  <!-- QUANTIZATION (3-box) -->
+  <text x="350" y="480" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#8888aa" text-anchor="middle">QUANTIZATION</text>
+
+  <rect x="140" y="490" width="110" height="45" rx="5" fill="#0c0c14" stroke="#10b981" stroke-width="2" class="bright"/>
+  <text x="195" y="518" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#10b981" text-anchor="middle">FP32</text>
+
+  <rect x="295" y="490" width="110" height="45" rx="5" fill="#0c0c14" stroke="#10b981" stroke-width="2" class="bright"/>
+  <text x="350" y="518" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#10b981" text-anchor="middle">FP16</text>
+
+  <rect x="450" y="490" width="110" height="45" rx="5" fill="#0c0c14" stroke="#10b981" stroke-width="2" class="bright"/>
+  <text x="505" y="518" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#10b981" text-anchor="middle">INT8</text>
+
+  <line x1="350" y1="535" x2="350" y2="560" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,560 345,550 355,550" fill="#1e1e30"/>
+
+  <!-- BENCHMARK & SERVING -->
+  <rect x="260" y="560" width="180" height="50" rx="6" fill="#0c0c14" stroke="#10b981" stroke-width="2"/>
+  <text x="350" y="580" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">BENCHMARK</text>
+  <text x="350" y="595" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">SERVING DECISION</text>
+
+  <!-- Animated packet -->
+  <g class="packet">
+    <rect x="346" y="70" width="8" height="6" fill="#10b981" rx="1"/>
+  </g>
+
+  <title>SynthQuanta Architecture</title>
+</svg>

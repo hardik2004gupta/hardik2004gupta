@@ -1,0 +1,118 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @keyframes packetDown1 {
+        0% { transform: translateY(-230px); opacity: 1; }
+        100% { transform: translateY(150px); opacity: 1; }
+      }
+      @keyframes packetDown2 {
+        0% { transform: translateY(-230px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateY(150px); opacity: 0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { stroke-opacity: 0.4; }
+        50% { stroke-opacity: 1; }
+      }
+      .packet { animation: packetDown1 3.5s ease-in-out infinite; }
+      .packet2 { animation: packetDown2 3.5s ease-in-out infinite; animation-delay: 1.2s; }
+      .packet3 { animation: packetDown2 3.5s ease-in-out infinite; animation-delay: 2.4s; }
+      .pulse1 { animation: nodePulse 4s ease-in-out infinite; animation-delay: 0s; }
+      .pulse2 { animation: nodePulse 4s ease-in-out infinite; animation-delay: 1.3s; }
+      .pulse3 { animation: nodePulse 4s ease-in-out infinite; animation-delay: 2.6s; }
+      .pulse4 { animation: nodePulse 4s ease-in-out infinite; animation-delay: 3.9s; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="520" fill="#050508"/>
+
+  <!-- Header label -->
+  <text x="450" y="35" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="400" fill="#4a4a6a" text-anchor="middle">
+    AI REQUESTS  ·  AGENT ACTIONS  ·  QUERIES
+  </text>
+
+  <!-- Connection lines from header to middle nodes -->
+  <line x1="225" y1="60" x2="225" y2="140" stroke="#1e1e30" stroke-width="2"/>
+  <line x1="450" y1="60" x2="450" y2="140" stroke="#1e1e30" stroke-width="2"/>
+  <line x1="675" y1="60" x2="675" y2="140" stroke="#1e1e30" stroke-width="2"/>
+
+  <!-- Middle layer nodes (3 systems) -->
+  <!-- InferaCordon (blue) -->
+  <rect x="120" y="140" width="210" height="90" rx="8" fill="#0c0c14" stroke="#4c9eff" stroke-width="2" class="pulse1"/>
+  <circle cx="135" cy="155" r="4" fill="#4c9eff"/>
+  <text x="225" y="175" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#e2e2f0" text-anchor="middle">
+    INFERACORDON
+  </text>
+  <text x="225" y="195" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">
+    Compute & Cost Control
+  </text>
+
+  <!-- ContraGate (violet) -->
+  <rect x="345" y="140" width="210" height="90" rx="8" fill="#0c0c14" stroke="#8b5cf6" stroke-width="2" class="pulse2"/>
+  <circle cx="360" cy="155" r="4" fill="#8b5cf6"/>
+  <text x="450" y="175" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#e2e2f0" text-anchor="middle">
+    CONTRAGATE
+  </text>
+  <text x="450" y="195" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">
+    Agent Safety & Governance
+  </text>
+
+  <!-- Veriducta (cyan) -->
+  <rect x="570" y="140" width="210" height="90" rx="8" fill="#0c0c14" stroke="#00d4ff" stroke-width="2" class="pulse3"/>
+  <circle cx="585" cy="155" r="4" fill="#00d4ff"/>
+  <text x="675" y="175" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#e2e2f0" text-anchor="middle">
+    VERIDUCTA
+  </text>
+  <text x="675" y="195" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">
+    RAG Reliability & Evals
+  </text>
+
+  <!-- Connection lines from middle to bottom -->
+  <line x1="225" y1="230" x2="225" y2="280" stroke="#1e1e30" stroke-width="2"/>
+  <line x1="450" y1="230" x2="450" y2="280" stroke="#1e1e30" stroke-width="2"/>
+  <line x1="675" y1="230" x2="675" y2="280" stroke="#1e1e30" stroke-width="2"/>
+
+  <!-- Hub diamond -->
+  <polygon points="450,280 480,310 450,340 420,310" fill="none" stroke="#2d2d4a" stroke-width="2"/>
+
+  <!-- Connection from hub to bottom -->
+  <line x1="450" y1="340" x2="450" y2="390" stroke="#1e1e30" stroke-width="2"/>
+
+  <!-- Bottom node (SynthQuanta - emerald) -->
+  <rect x="320" y="390" width="260" height="90" rx="8" fill="#0c0c14" stroke="#10b981" stroke-width="2" class="pulse4"/>
+  <circle cx="335" cy="405" r="4" fill="#10b981"/>
+  <text x="450" y="425" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="15" font-weight="700" fill="#e2e2f0" text-anchor="middle">
+    SYNTHQUANTA
+  </text>
+  <text x="450" y="445" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">
+    Model Engineering & Serving
+  </text>
+
+  <!-- Animated packets on connection lines -->
+  <!-- Packet 1 - InferaCordon line -->
+  <g class="packet">
+    <rect x="221" y="60" width="8" height="6" fill="#4c9eff" rx="1"/>
+  </g>
+
+  <!-- Packet 2 - ContraGate line (delayed) -->
+  <g class="packet2">
+    <rect x="446" y="60" width="8" height="6" fill="#8b5cf6" rx="1"/>
+  </g>
+
+  <!-- Packet 3 - Veriducta line (delayed) -->
+  <g class="packet3">
+    <rect x="671" y="60" width="8" height="6" fill="#00d4ff" rx="1"/>
+  </g>
+
+  <!-- Packet 4 - Hub to SynthQuanta -->
+  <g class="packet" style="animation-delay: 0.8s;">
+    <rect x="446" y="340" width="8" height="6" fill="#10b981" rx="1"/>
+  </g>
+
+  <title>AI Systems Architecture Map</title>
+</svg>

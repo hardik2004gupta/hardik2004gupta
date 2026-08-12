@@ -1,215 +1,279 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=HARDIK%20GUPTA&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=ML%20Engineer%20%7C%20Data%20Scientist%20%7C%20Builder&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+![Hero Banner](assets/hero/hero-banner.svg)
 
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=false&width=700&lines=Training+models+that+outthink+the+noise.;Building+APIs+that+run+in+under+100ms.;From+well+logs+to+anime+recs+%E2%80%94+ML+is+everywhere.;Currently+hacking+the+future+%40+MeitY." alt="Typing SVG" />
-</a>
+---
 
-<br/>
+### **I BUILD SYSTEMS AROUND MODELS**
 
-<!-- Social Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hardikgupta2004-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hardikgupta2004)
-[![Portfolio](https://img.shields.io/badge/Portfolio-hardik--gupta.netlify.app-A78BFA?style=for-the-badge&logo=netlify&logoColor=white)](https://hardik-gupta.netlify.app)
-[![GitHub](https://img.shields.io/badge/GitHub-hardik2004gupta-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hardik2004gupta)
-[![Email](https://img.shields.io/badge/Email-hardik2004gupta%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hardik2004gupta@gmail.com)
+Not applications that *call* models. Infrastructure that *governs* them: inference control planes, agent safety proxies, RAG reliability platforms, and model engineering runtimes.
+
+**The four systems below represent different layers of AI systems engineering.**
 
 </div>
 
 ---
 
-## `$ whoami`
-
-```python
-class HardikGupta:
-    def __init__(self):
-        self.name        = "Hardik Gupta"
-        self.location    = "New Delhi, India 🇮🇳"
-        self.education   = "B.Tech Electronics (VLSI) @ GGSIPU • 2023–2027"
-        self.experience  = "Project Intern @ MeitY (Ministry of Electronics & IT)"
-        self.role        = "ML Engineer | Data Scientist | Backend Developer"
-
-    @property
-    def currently(self):
-        return [
-            "🔬 Building XGBoost models predicting sonic wave travel times (R² > 0.92)",
-            "⚡ Deploying sub-100ms FastAPI inference endpoints in production",
-            "📡 Exploring signal processing, NLP & computer vision at scale",
-        ]
-
-    @property
-    def ask_me_about(self):
-        return ["ML pipelines", "model deployment", "FastAPI", "ETL with Airflow", "OpenCV"]
-
-    def __str__(self):
-        return "Turning raw data into decisions — one model at a time."
-```
-
----
-
-## ⚡ Tech Arsenal
+## AI SYSTEMS ARCHITECTURE
 
 <div align="center">
 
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![AI Systems Map](assets/systems/systems-map.svg)
 
-### Machine Learning & AI
-![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-189A68?style=for-the-badge&logo=xgboost&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+</div>
 
-### Data Engineering & Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache_Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+The architecture connects four foundational systems:
 
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
+- **INFERACORDON** — Compute & cost control plane for inference
+- **CONTRAGATE** — Safety & governance proxy for agent execution
+- **VERIDUCTA** — Causal reliability & evals platform for RAG
+- **SYNTHQUANTA** — Model engineering & serving runtime
+
+Together, they form a unified approach to AI systems infrastructure.
+
+---
+
+## CONTRAGATE
+
+### Agent Execution Safety & Governance Proxy
+
+<div align="center">
+
+![ContraGate Architecture](assets/projects/contragate-arch.svg)
+
+</div>
+
+**Problem:** Autonomous agents can execute destructive database operations without understanding their blast radius, reversibility, or historical precedent.
+
+**Solution:** An inline MCP Agent Runtime that intercepts tool calls, analyzes consequences, retrieves historical context, simulates risky mutations, and routes high-risk actions through Human-in-the-Loop approval.
+
+### System Components
+
+`LangGraph` · `MCP (Model Context Protocol)` · `Tool Calling` · `PostgreSQL/pgvector` · `Transaction Sandboxing` · `Audit Logging` · `HITL Workflows`
+
+### Verified Signal
+
+- **13** end-to-end execution workflows (auto-execution, HITL review, permanent operations, constrained re-analysis)
+- **680+** test regression suite
+- **3-agent** LangGraph orchestration with 6 permission-scoped MCP servers
+
+[GitHub ↗](#) | [Live Demo ↗](#)
+
+---
+
+## INFERACORDON
+
+### Dynamic Compute & Cost Control Plane for Reasoning Models
+
+<div align="center">
+
+![InferaCordon Architecture](assets/projects/inferacordon-arch.svg)
+
+</div>
+
+**Problem:** Reasoning models can consume excessive hidden reasoning tokens, increasing inference cost and latency without fine-grained per-request compute control.
+
+**Solution:** A governed AI inference control plane that scores request complexity, assigns compute budgets, routes requests to appropriate models, and escalates failed verification to higher budgets.
+
+### System Components
+
+`vLLM` · `Complexity Scoring` · `Model Routing` · `Semantic Caching` · `Guardrails` · `W3C Tracing` · `Cost Attribution` · `OpenTelemetry`
+
+### Verified Signal
+
+- **500-sample** evaluation harness
+- **5** datasets
+- **6** inference baselines
+- Measures: reasoning-token efficiency, cost per correct answer, quality, latency, fallback behavior
+
+[GitHub ↗](#) | [Live Demo ↗](#)
+
+---
+
+## VERIDUCTA
+
+### Causal Reliability & Evals Platform for RAG
+
+<div align="center">
+
+![Veriducta Architecture](assets/projects/veriducta-arch.svg)
+
+</div>
+
+**Problem:** RAG systems can produce incorrect answers while conventional logs cannot identify whether retrieval, ranking, context construction, generation, or verification caused the failure.
+
+**Solution:** A causal RAG reliability layer that records execution evidence and replays controlled pipeline changes to isolate the stage responsible for an incorrect response.
+
+### System Components
+
+`Hybrid Retrieval (BM25 + Dense)` · `RRF` · `Cross-Encoder Reranking` · `NLI Verification` · `Counterevidence Search` · `Controlled Replay` · `OpenTelemetry` · `Prometheus` · `RAGAS` · `Qdrant`
+
+### Verified Signal
+
+- **92.8%** code coverage
+- **40** golden QA records
+- **60** synthetic context-corruption scenarios for causal failure analysis
+
+[GitHub ↗](#) | [Live Demo ↗](#)
+
+---
+
+## SYNTHQUANTA
+
+### AI Research Engineering & Model Serving Runtime
+
+<div align="center">
+
+![SynthQuanta Architecture](assets/projects/synthquanta-arch.svg)
+
+</div>
+
+**Problem:** Traditional ML workflows often stop at training accuracy without systematically testing data quality, distribution-shift robustness, model compression, and inference efficiency.
+
+**Solution:** A reproducible model-engineering platform spanning synthetic sensor-data generation, fault injection, LoRA/QLoRA fine-tuning, robustness evaluation, quantization, and model serving.
+
+### System Components
+
+`PyTorch` · `XGBoost` · `Synthetic Fault Injection` · `LoRA / QLoRA` · `Quantization (FP32/FP16/INT8)` · `MLflow` · `ONNX` · `Model Serving` · `Benchmarking`
+
+### Verified Signal
+
+- Automated benchmark pipeline tracking **P50/P95/P99** latency, throughput, memory, model size, F1, IoU
+- Distribution-shift robustness evaluation across **FP32, FP16, INT8** variants
+- Experiment lineage and promotion gates
+
+[GitHub ↗](#) | [Live Demo ↗](#)
+
+---
+
+## ENGINEERING STACK
+
+### Model Engineering
+`PyTorch` · `Transformers` · `LoRA/QLoRA` · `Quantization (FP32/FP16/INT8)` · `ONNX` · `Optuna` · `XGBoost` · `scikit-learn` · `MLflow`
+
+### Inference & Serving
+`vLLM` · `FastAPI` · `Model Routing` · `Semantic Caching` · `OpenTelemetry` · `Prompt Caching` · `Docker`
+
+### Retrieval & RAG
+`Hybrid Retrieval (BM25 + Dense)` · `Qdrant` · `Cross-Encoder Reranking` · `RRF` · `RAGAS` · `NLI Verification` · `LangSmith`
+
+### Agent Systems
+`LangGraph` · `MCP (Model Context Protocol)` · `Tool Calling` · `pgvector` · `PostgreSQL` · `HITL Workflows`
+
+### Evaluation & Observability
+`OpenTelemetry` · `Prometheus` · `W3C Tracing` · `LangSmith` · `Audit Logging` · `Cost Attribution`
+
+### Infrastructure & DevOps
+`PostgreSQL` · `Redis` · `Docker` · `Linux` · `Git` · `CI/CD`
+
+### Software Engineering
+`Python` · `C++` · `SQL` · `REST APIs` · `System Design` · `Distributed Systems` · `DSA`
+
+---
+
+## ADDITIONAL SYSTEMS
+
+### Velora — Multi-Provider AI Inference Gateway
+
+FastAPI gateway abstracting OpenAI, Anthropic, and Google Gemini behind a unified provider interface. Implements policy-driven request routing, provider fallback, Redis prompt caching, PostgreSQL analytics, and OpenTelemetry tracing.
+
+**Stack:** `FastAPI` · `PostgreSQL` · `Redis` · `OpenTelemetry`
+
+[GitHub ↗](#) | [Live Demo ↗](#)
+
+### MeitY — Ministry of Electronics & Information Technology
+
+**Project Intern, Jul 2025 – Sep 2025**
+
+XGBoost regression on sonic wave travel time prediction (compressional/shear) from well-log data: **R² > 0.92**. Built FastAPI inference service with <**100 ms** latency, feature preprocessing, and model artifact management. Demonstrated ML alternative to direct sonic logging in oil & gas workflows.
+
+---
+
+## VERIFIED ENGINEERING SIGNAL
+
+These are engineering validation metrics, not production telemetry:
+
+| System | Metric | Value |
+|---|---|---|
+| **ContraGate** | Execution workflows | 13 |
+| **ContraGate** | Regression test suite | 680+ |
+| **InferaCordon** | Evaluation samples | 500 |
+| **InferaCordon** | Inference baselines | 6 |
+| **Veriducta** | Code coverage | 92.8% |
+| **Veriducta** | Golden QA records | 40 |
+| **Veriducta** | Corruption scenarios | 60 |
+
+---
+
+## ENGINEERING PHILOSOPHY
+
+**A MODEL IS NOT A SYSTEM.**
+Models are components. Systems require governance, observability, reliability layers, and careful trade-off optimization.
+
+**INFERENCE WITHOUT OBSERVABILITY IS A BLACK BOX.**
+You cannot optimize what you cannot measure. Tracing, cost attribution, and latency profiling are non-negotiable.
+
+**RAG NEEDS DIAGNOSTICS, NOT JUST RETRIEVAL.**
+When RAG fails, you need to know which stage caused the failure. Causal diagnosis is the difference between debugging in the dark and surgical optimization.
+
+**AGENTS NEED GOVERNANCE BEFORE AUTONOMY.**
+An autonomous agent without a policy layer and blast-radius analysis is a footgun. Safety first, then scaling.
+
+**BENCHMARK WHAT YOU DEPLOY.**
+Production models need systematic evaluation across latency, throughput, robustness, and quantization variants. Make trade-off decisions visible.
+
+**OPTIMIZE FOR CORRECTNESS × COST × LATENCY.**
+These three constraints form a triangle. All engineering decisions live within this space.
+
+---
+
+## EXPERIENCE
+
+### Ministry of Electronics & Information Technology (MeitY)
+**Project Intern** | Jul 2025 – Sep 2025
+
+Developed XGBoost regression for sonic wave travel time prediction from well-log data (R² > 0.92). Built FastAPI inference service (<100ms latency) with feature preprocessing and model artifact serving. Delivered ML alternative to direct sonic logging.
+
+---
+
+## EDUCATION
+
+**Maharaja Agrasen Institute of Technology, Delhi**  
+Bachelor of Technology in Electronics Engineering (VLSI Design & Technology)  
+2023 – 2027
+
+Relevant Coursework: Machine Learning · Probability & Statistics · Linear Algebra · Signals & Systems
+
+---
+
+## ACHIEVEMENTS
+
+| Award | Description |
+|---|---|
+| **HackWithMAIT 6.0** | Winner — 1st of 650+ participants for real-time OpenCV-based microplastic detection system |
+| **IEEE SmartOHack 3.0** | First Runner-Up — 120+ participants for AI-powered structural crack detection and risk-analysis system |
+| **Competitive Programming** | 500+ Data Structures & Algorithms problems solved |
+| **Leadership** | Former Vice-President, IOSD MAIT — led technical operations and developer-focused initiatives |
+
+---
+
+## CONTACT & SOCIAL
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-hardik2004gupta-181717?style=flat-square&logo=github)](https://github.com/hardik2004gupta)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hardikgupta2004-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/hardikgupta2004)
+[![Email](https://img.shields.io/badge/Email-hardik2004gupta%40gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:hardik2004gupta@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hardik--gupta.netlify.app-000000?style=flat-square&logo=globe)](https://hardik-gupta.netlify.app)
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛢️ Sonic Wave Predictor
-**`Python` `XGBoost` `FastAPI` `Signal Processing`**
-
-> Predicting what drilling costs millions to measure — with ML.
-
-- 📈 **R² > 0.92** on DTC & DTS sonic wave travel times
-- 🌊 Wavelet-based feature engineering on well log data
-- ⚡ FastAPI inference API with **< 100ms** latency
-- 🏭 Deployed as AI alternative to costly sonic logging in **oil & gas**
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://hardik-gupta.netlify.app) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hardik2004gupta)
-
-</td>
-<td width="50%" valign="top">
-
-### 🎌 OtakuNet
-**`Machine Learning` `NLP` `FastAPI` `SciPy`**
-
-> 28,000+ anime titles. One recommendation engine that actually gets you.
-
-- 🔍 **TF-IDF + Cosine Similarity** for content-based filtering
-- 📦 Optimized with **SciPy sparse matrices** for scale
-- 🚀 Served via **FastAPI** REST endpoints
-- 🎯 Zero cold-start — pure content intelligence
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://hardik-gupta.netlify.app) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hardik2004gupta)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌌 NASA APOD ETL Pipeline
-**`Apache Airflow` `Docker` `PostgreSQL` `Data Engineering`**
-
-> The cosmos, delivered to your database — daily, automatically.
-
-- 🔄 Fully automated **Apache Airflow DAGs**
-- 🐳 **Dockerized** for one-command deployment
-- 🛢️ Structured ingestion into **PostgreSQL**
-- 📡 Pulls from NASA's official APOD API
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/hardik2004gupta)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔬 Microplastic Detector *(Hackathon Winner)*
-**`OpenCV` `Arduino` `ESP32` `Computer Vision`**
-
-> 1st place. 650+ competitors. Real-time vision on a microcontroller.
-
-- 🥇 **Winner @ HackWithMAIT 6.0** — 650+ participants
-- 📷 Live **OpenCV** particle detection from video streams
-- 🤖 **Arduino/ESP32** hardware alert integration
-- 🌊 Environmental ML for a real-world problem
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Experience
-
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│  🏛️  Ministry of Electronics & IT (MeitY)       Jul 2025 – Sept 2025   │
-│  Project Intern                                 New Delhi, India         │
-│                                                                          │
-│  ► Trained XGBoost models on well log data → R² > 0.92                 │
-│  ► Engineered wavelet-based features for DTC/DTS prediction             │
-│  ► Built & deployed FastAPI endpoint → <100ms real-time inference       │
-│  ► Delivered AI alternative to sonic logging in the oil & gas sector    │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
----
-
-## 🏆 Achievements & Leadership
-
-| 🥇 | **HackWithMAIT 6.0 Champion** — Ranked #1 among 650+ participants with real-time microplastic CV system |
-|:--:|:--|
-| 👑 | **Vice-President @ IOSD MAIT** — Led technical events, workshops, design & sponsorship operations |
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hardik2004gupta&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&icon_color=A78BFA&text_color=ffffff&ring_color=A78BFA" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hardik2004gupta&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=A78BFA&text_color=ffffff" height="180"/>
+### **HARDIK // AI SYSTEMS LAB**
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hardik2004gupta&theme=tokyonight&hide_border=true&background=0d1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" height="180"/>
-
-</div>
-
----
-
-## 📚 What I'm Learning
-
-```
-[ ████████████████████░░░ ] Deep Learning Architecture
-[ ████████████░░░░░░░░░░░ ] MLOps & Model Monitoring
-[ ██████████████░░░░░░░░░ ] Large Language Models & RAG
-[ ████████░░░░░░░░░░░░░░░ ] Distributed Systems
-```
-
----
-
-<div align="center">
-
-### 💬 Let's Build Something That Matters
-
-*I'm open to research collabs, internships, open-source contributions, and ambitious side projects.*
-
-[![Email Me](https://img.shields.io/badge/📬_Email_Me-hardik2004gupta%40gmail.com-A78BFA?style=for-the-badge)](mailto:hardik2004gupta@gmail.com)
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-hardik--gupta.netlify.app-302b63?style=for-the-badge)](https://hardik-gupta.netlify.app)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+*Build → Measure → Break → Rebuild*
 
 </div>

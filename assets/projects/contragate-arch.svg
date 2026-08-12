@@ -1,0 +1,83 @@
+<svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @keyframes flowDown {
+        0% { transform: translateY(-385px); }
+        100% { transform: translateY(380px); }
+      }
+      @keyframes branchPulse {
+        0%, 100% { opacity: 0.3; }
+        50% { opacity: 1; }
+      }
+      .packet { animation: flowDown 4s ease-in-out infinite; }
+      .branch { animation: branchPulse 3s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="700" height="480" fill="#050508"/>
+
+  <text x="350" y="25" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="18" font-weight="700" fill="#8b5cf6" text-anchor="middle">
+    CONTRAGATE
+  </text>
+  <text x="350" y="45" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="11" font-weight="400" fill="#8888aa" text-anchor="middle">
+    Agent Execution Safety & Governance Proxy
+  </text>
+
+  <!-- Flow line -->
+  <line x1="350" y1="70" x2="350" y2="460" stroke="#1e1e30" stroke-width="2"/>
+
+  <!-- AGENT -->
+  <rect x="280" y="70" width="140" height="50" rx="6" fill="#0c0c14" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="350" y="100" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">AGENT</text>
+
+  <!-- Arrow -->
+  <line x1="350" y1="120" x2="350" y2="150" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,150 345,140 355,140" fill="#1e1e30"/>
+
+  <!-- MCP PROXY -->
+  <rect x="280" y="150" width="140" height="50" rx="6" fill="#0c0c14" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="350" y="180" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">MCP PROXY</text>
+
+  <!-- Arrow -->
+  <line x1="350" y1="200" x2="350" y2="230" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,230 345,220 355,220" fill="#1e1e30"/>
+
+  <!-- RISK ANALYSIS -->
+  <rect x="280" y="230" width="140" height="50" rx="6" fill="#0c0c14" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="350" y="260" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">RISK ANALYSIS</text>
+
+  <!-- Arrow -->
+  <line x1="350" y1="280" x2="350" y2="310" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="350,310 345,300 355,300" fill="#1e1e30"/>
+
+  <!-- Branch point -->
+  <circle cx="350" cy="310" r="3" fill="#8b5cf6" opacity="0.6"/>
+
+  <!-- LOW RISK branch -->
+  <line x1="350" y1="310" x2="220" y2="350" stroke="#1e1e30" stroke-width="2"/>
+  <rect x="140" y="350" width="140" height="50" rx="6" fill="#0c0c14" stroke="#10b981" stroke-width="2" class="branch"/>
+  <text x="210" y="380" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#10b981" text-anchor="middle">EXECUTE</text>
+
+  <!-- HIGH RISK branch -->
+  <line x1="350" y1="310" x2="480" y2="350" stroke="#1e1e30" stroke-width="2"/>
+  <rect x="440" y="350" width="100" height="50" rx="6" fill="#0c0c14" stroke="#f59e0b" stroke-width="2" class="branch"/>
+  <text x="490" y="380" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="700" fill="#f59e0b" text-anchor="middle">SIMULATE</text>
+
+  <!-- High risk flow downward -->
+  <line x1="490" y1="400" x2="490" y2="420" stroke="#1e1e30" stroke-width="2"/>
+  <polygon points="490,420 485,410 495,410" fill="#1e1e30"/>
+
+  <!-- POLICY -->
+  <rect x="420" y="420" width="140" height="50" rx="6" fill="#0c0c14" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="490" y="450" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="13" font-weight="700" fill="#e2e2f0" text-anchor="middle">POLICY → HITL</text>
+
+  <!-- Animated packet -->
+  <g class="packet">
+    <rect x="346" y="70" width="8" height="6" fill="#8b5cf6" rx="1"/>
+  </g>
+
+  <title>ContraGate Architecture</title>
+</svg>

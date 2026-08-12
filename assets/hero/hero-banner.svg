@@ -1,0 +1,59 @@
+<svg viewBox="0 0 900 280" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.4; }
+        50% { opacity: 1; }
+      }
+      @keyframes slideRight {
+        0% { transform: translateX(-800px); }
+        100% { transform: translateX(750px); }
+      }
+      .node { animation: nodePulse 3s ease-in-out infinite; }
+      .node1 { animation-delay: 0s; }
+      .node2 { animation-delay: 1s; }
+      .node3 { animation-delay: 2s; }
+      .packet { animation: slideRight 4s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        * { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="280" fill="#050508"/>
+
+  <!-- Title section -->
+  <text x="450" y="60" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="48" font-weight="700" fill="#e2e2f0" text-anchor="middle">
+    HARDIK GUPTA
+  </text>
+
+  <text x="450" y="100" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="18" font-weight="400" fill="#8888aa" text-anchor="middle">
+    AI / ML SYSTEMS ENGINEER
+  </text>
+
+  <text x="450" y="130" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="14" font-weight="400" fill="#4a4a6a" text-anchor="middle">
+    LLM SYSTEMS  ·  INFERENCE  ·  AGENTS  ·  AI BACKENDS
+  </text>
+
+  <!-- Architecture signal section -->
+  <line x1="80" y1="180" x2="820" y2="180" stroke="#1e1e30" stroke-width="2"/>
+
+  <!-- Nodes on the signal line -->
+  <circle class="node node1" cx="80" cy="180" r="5" fill="#4c9eff" opacity="0.4"/>
+  <circle class="node node2" cx="330" cy="180" r="5" fill="#8b5cf6" opacity="0.4"/>
+  <circle class="node node3" cx="580" cy="180" r="5" fill="#00d4ff" opacity="0.4"/>
+  <circle class="node" cx="820" cy="180" r="5" fill="#10b981" opacity="0.4"/>
+
+  <!-- Animated data packet -->
+  <g class="packet">
+    <rect x="90" y="176" width="12" height="8" fill="#4c9eff" rx="1"/>
+  </g>
+
+  <!-- Footer text -->
+  <text x="450" y="250" font-family="'JetBrains Mono', 'Courier New', monospace" font-size="12" font-weight="400" fill="#4a4a6a" text-anchor="middle">
+    BUILD SYSTEMS AROUND MODELS
+  </text>
+
+  <title>AI Systems Lab — Hardik Gupta</title>
+</svg>
