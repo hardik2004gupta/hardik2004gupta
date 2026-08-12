@@ -1,131 +1,205 @@
-<p align="center"><img src="./assets/hero/system-panel.svg" width="100%" alt="Hardik Gupta AI and ML engineering system interface" /></p>
+<!--
+  ┌──────────────────────────────────────────────────────────────────┐
+  │  HEADS-UP: replace every `#` placeholder below with real URLs      │
+  │  (Live Demo / GitHub links per project) and swap `your-username`   │
+  │  in the optional stats block near the bottom before publishing.    │
+  └──────────────────────────────────────────────────────────────────┘
+-->
 
-<p align="center"><img src="./assets/systems/status-strip.svg" width="100%" alt="Engineering focus telemetry strip showing LLM systems, inference, AI backends, and production-oriented infrastructure" /></p>
+<div align="center">
 
-## MISSION
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=210&section=header&text=Hardik%20Gupta&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%2FML%20Engineer%20%C2%B7%20LLM%20Systems%20%C2%B7%20Inference%20Infrastructure%20%C2%B7%20AI%20Backend&descAlignY=58&descSize=16" width="100%"/>
 
-I engineer production-oriented AI systems across model serving, retrieval, evaluation, routing, and observability. My work focuses on turning capable models into reliable infrastructure that can be measured, optimized, and operated.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=680&lines=Building+end-to-end+LLM+systems;Multi-provider+inference+gateways;RAG+reliability+%26+evaluation+platforms;Model+quantization%2C+serving+%26+routing;Shipping+for+performance+%26+production+scale" alt="Typing SVG" />
+</a>
 
-`LLM SYSTEMS` · `INFERENCE INFRASTRUCTURE` · `AI BACKEND ENGINEERING` · `RAG & HYBRID RETRIEVAL` · `EVALUATION & RELIABILITY` · `MODEL SERVING` · `DISTRIBUTED SYSTEMS`
+<br/>
 
-<p align="center"><img src="./assets/systems/systems-map.svg" width="100%" alt="AI and ML engineering systems map connecting LLM systems, inference, AI backends, retrieval, routing, and production infrastructure" /></p>
+<img src="https://img.shields.io/badge/focus-inference%20infra-8B5CF6?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/focus-LLMOps-06B6D4?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/focus-AI%20backend-22C55E?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/mindset-production--first-F59E0B?style=flat-square&labelColor=0d1117" />
 
-## ENGINEERING DOMAINS
+</div>
 
-<table><tr><td valign="top" width="50%"><strong>MODEL SYSTEMS</strong><br><br><code>Python</code> · <code>PyTorch</code> · <code>Transformers</code><br><code>LoRA / QLoRA</code> · <code>Quantization</code></td><td valign="top" width="50%"><strong>RETRIEVAL & EVALUATION</strong><br><br><code>RAG</code> · <code>Embeddings</code> · <code>Hybrid Retrieval</code><br><code>Reranking</code> · <code>NLI</code> · <code>LLM Evaluation</code></td></tr><tr><td valign="top"><strong>INFRASTRUCTURE</strong><br><br><code>FastAPI</code> · <code>PostgreSQL</code> · <code>Redis</code><br><code>Docker</code> · <code>OpenTelemetry</code></td><td valign="top"><strong>SYSTEM RELIABILITY</strong><br><br><code>Model Routing</code> · <code>Prompt Caching</code> · <code>Observability</code><br><code>Cost Control</code> · <code>Production Serving</code></td></tr></table>
+---
 
-## SELECTED SYSTEMS
+## `> whoami`
 
-### VELORA
-**Multi-Provider AI Inference Platform**
+```text
+AI/ML Engineer building end-to-end LLM systems, inference infrastructure,
+and AI backends. I work close to the metal of production AI — multi-provider
+inference gateways, RAG evaluation & reliability platforms, and model
+quantization / serving runtimes — with an obsession for performance,
+scalability, and clean deployment.
+```
 
-<p align="center"><img src="./assets/projects/velora-architecture.svg" width="100%" alt="Multi-provider AI inference gateway architecture with routing, provider abstraction, caching, analytics, and observability" /></p>
+---
 
-A unified FastAPI inference gateway routing requests across OpenAI, Anthropic, and Google Gemini through a common provider abstraction. The system brings routing inspection, fallback paths, Redis caching, Postgres analytics, and OpenTelemetry into one operating surface.
+## `> tech.stack`
 
-**Thesis:** make provider choice and serving behavior inspectable without scattering infrastructure across adapters.
+<div align="center">
 
-`Python` `FastAPI` `Next.js` `PostgreSQL` `Redis` `Docker` `OpenAI` `Anthropic` `Gemini`
+**Languages**
 
-### VERIDUCTA
-**Causal Reliability & Evaluation Platform for RAG**
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-<p align="center"><img src="./assets/projects/veriducta-architecture.svg" width="100%" alt="Causal RAG reliability and evaluation architecture from hybrid retrieval through NLI verification and evidence replay" /></p>
+**AI / ML**
 
-A reliability layer for retrieval-augmented generation: hybrid BM25 and dense retrieval, reciprocal rank fusion, temporal filtering, cross-encoder reranking, and NLI-based counterevidence checks.
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logoColor=white)
+![LoRA / QLoRA](https://img.shields.io/badge/LoRA%20%2F%20QLoRA-9146FF?style=for-the-badge&logoColor=white)
+![Quantization](https://img.shields.io/badge/Quantization%20FP32%2FFP16%2FINT8-1F6FEB?style=for-the-badge&logoColor=white)
 
-**Thesis:** make retrieval quality, evidence, and failure modes replayable instead of treating evaluation as a final score.
+**LLM Systems**
 
-**Signal:** `92.8% CODE COVERAGE` · `40 GOLDEN QA RECORDS` · `60 SYNTHETIC CONTEXT-CORRUPTION SCENARIOS`
+![RAG](https://img.shields.io/badge/RAG-10A37F?style=for-the-badge&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hybrid Retrieval](https://img.shields.io/badge/Hybrid%20Retrieval%20(BM25%2BDense)-5B21B6?style=for-the-badge&logoColor=white)
+![Reranking](https://img.shields.io/badge/Cross--Encoder%20Reranking-7C3AED?style=for-the-badge&logoColor=white)
+![NLI](https://img.shields.io/badge/NLI%20Verification-4338CA?style=for-the-badge&logoColor=white)
+![LLM Eval](https://img.shields.io/badge/LLM%20Evaluation-DB2777?style=for-the-badge&logoColor=white)
+![Model Routing](https://img.shields.io/badge/Model%20Routing-0EA5E9?style=for-the-badge&logoColor=white)
+![Prompt Caching](https://img.shields.io/badge/Prompt%20Caching-EA580C?style=for-the-badge&logoColor=white)
 
-`Python` `LangGraph` `LangSmith` `FastAPI` `PostgreSQL` `Redis` `Qdrant` `RAGAS` `OpenAI`
+**Backend & Infrastructure**
 
-### SYNTHQUANTA
-**AI Research Engineering & Model Serving Runtime**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=for-the-badge&logo=opentelemetry&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=FCC624)
 
-<p align="center"><img src="./assets/projects/synthquanta-architecture.svg" width="100%" alt="AI model serving and quantization pipeline from synthetic data and fault injection through robustness evaluation and benchmarking" /></p>
+</div>
 
-A research-to-serving runtime connecting synthetic data, fault injection, LoRA / QLoRA adaptation, robustness evaluation, quantization, and model benchmarking.
+---
 
-**Thesis:** connect experimentation to serving so model changes can be measured before they become production behavior.
+## `> featured.projects`
 
-`Python` `PyTorch` `XGBoost` `MLflow` `FastAPI` `Docker` `ONNX` `Optuna` `NumPy` `Pandas`
+> Four systems built around a single thesis: **AI in production is an infrastructure problem.**
 
-<details><summary>RESEARCH SYSTEMS</summary>
+<br/>
 
-#### CONTRAGATE
-**Agent Execution Safety & Governance Proxy**
+### 🛰️ &nbsp; Veriducta — Causal Reliability & Evals Platform for RAG
 
-<p align="center"><img src="./assets/projects/contragate-architecture.svg" width="100%" alt="Agent execution safety and governance proxy with MCP interception, risk gates, and audit approval" /></p>
+<sub>`Advanced Retrieval` · `Evals` · `Observability` · `Tracing` · `Context Engineering` · `LLMOps`</sub>
 
-MCP proxy with tool-call interception, deterministic risk gates, transaction sandboxing, audit logging, and human-in-the-loop approval.
+[![Live Demo](https://img.shields.io/badge/▶%20Live%20Demo-8B5CF6?style=for-the-badge)](#)&nbsp;[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](#)
 
-**Signal:** `680+ TEST REGRESSION SUITE` · `13 END-TO-END EXECUTION WORKFLOWS`
+> **Problem** — RAG systems return wrong answers, but conventional logs can't tell you *whether retrieval, ranking, context, generation, or verification* caused the failure.
+>
+> **Solution** — A causal RAG reliability layer that records execution evidence and replays controlled pipeline changes to isolate the exact stage responsible for a bad response.
 
-#### INFERACORDON
-**Dynamic Compute & Cost Control Plane for Reasoning Models**
+- 🔍 **Advanced retrieval** — BM25 + dense retrieval, Reciprocal Rank Fusion, temporal filtering, cross-encoder reranking, and parent/child expansion.
+- 🧪 **Causal evals & observability** — controlled replay with OpenTelemetry + Prometheus, evidence logging, NLI verification, counterevidence search, and regression evals.
+- 📊 **Impact** — reproducible eval suite hitting **92.8% code coverage**, **40 golden QA records**, and **60 synthetic context-corruption scenarios**.
 
-<p align="center"><img src="./assets/projects/inferacordon-architecture.svg" width="100%" alt="Dynamic compute and cost control plane with complexity scoring, budgets, routing, caching, and tracing" /></p>
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangSmith](https://img.shields.io/badge/-LangSmith-1C3C3C?style=flat-square)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square)
+![RAGAS](https://img.shields.io/badge/-RAGAS-5B21B6?style=flat-square)
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
-Complexity scoring, compute budgets, model routing, semantic caching, vLLM, guardrails, verification, W3C tracing, cost attribution, and audit logging.
+<br/>
 
-**Signal:** `500-SAMPLE EVALUATION` · `5 DATASETS` · `6 INFERENCE BASELINES`
+### ⚗️ &nbsp; SynthQuanta — AI Research Engineering & Model Serving Runtime
 
-</details>
+<sub>`Synthetic Data` · `Model Serving` · `Quantization` · `Benchmarking` · `ML Infrastructure` · `Inference Optimization`</sub>
 
-## ARCHITECTURE LAB
+[![Live Demo](https://img.shields.io/badge/▶%20Live%20Demo-06B6D4?style=for-the-badge)](#)&nbsp;[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](#)
 
-<p align="center"><img src="./assets/diagrams/inference-flow.svg" width="100%" alt="AI inference flow from request through routing, model execution, verification, observability, and response" /></p>
+> **Problem** — Most ML workflows stop at training accuracy, ignoring data quality, distribution-shift robustness, model compression, and inference efficiency.
+>
+> **Solution** — A reproducible model-engineering platform spanning synthetic sensor-data generation, fault injection, LoRA/QLoRA fine-tuning, robustness evaluation, quantization, and serving.
 
-<p align="center"><img src="./assets/diagrams/evaluation-loop.svg" width="100%" alt="Evaluation loop from input through retrieval, generation, verification, measurement, replay, and improvement" /></p>
+- 🌫️ **Synthetic data engineering** — controlled sensor faults (noise, drift, dropout, clipping, timestamp gaps, sampling jitter) feeding fine-tuning and distribution-shift evaluation.
+- ⚙️ **Serving & optimization** — FP32/FP16/INT8 optimization, a serving runtime, model registration, experiment lineage, and promotion gates.
+- 📈 **Impact** — automated benchmark pipeline tracking **P50/P95/P99 latency**, throughput, memory, model size, **F1, IoU, and robustness** across FP32 / FP16 / INT8 variants.
 
-## TECHNICAL STACK
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![XGBoost](https://img.shields.io/badge/-XGBoost-337AB7?style=flat-square)
+![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![ONNX](https://img.shields.io/badge/-ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Optuna](https://img.shields.io/badge/-Optuna-2A6DB0?style=flat-square)
+![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-| Layer | Systems |
-|---|---|
-| **LANGUAGES** | Python · C++ · SQL |
-| **AI / MODELING** | PyTorch · Transformers · scikit-learn · XGBoost |
-| **LLM SYSTEMS** | LoRA · QLoRA · Quantization · RAG · LangGraph · Embeddings |
-| **RETRIEVAL / EVALUATION** | Qdrant · Hybrid Retrieval · Reranking · NLI · LLM Evaluation |
-| **BACKEND / INFRASTRUCTURE** | FastAPI · PostgreSQL · Redis · Docker · OpenTelemetry |
-| **ENGINEERING** | Git · Linux · REST APIs · OOP · DSA · System Design · Unit Testing · CI/CD · Distributed Systems |
+<br/>
 
-## ENGINEERING SIGNAL
+### 🛡️ &nbsp; ContraGate — Agent Execution Safety & Governance Proxy
 
-<p align="center"><img src="./assets/metrics/signal-panel.svg" width="100%" alt="Verified engineering signal metrics including DSA problems, competition participation, code coverage, regression tests, and evaluation samples" /></p>
+<sub>`MCP` · `Tool Calling` · `Multi-Agent Systems` · `Human-in-the-Loop` · `Governance` · `Distributed Systems`</sub>
 
-## ACHIEVEMENTS
+[![Live Demo](https://img.shields.io/badge/▶%20Live%20Demo-22C55E?style=for-the-badge)](#)&nbsp;[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](#)
 
-- **WINNER** — HackWithMAIT 6.0, 1st among 650+ participants
-- **FIRST RUNNER-UP** — IEEE SmartOHack 3.0, among 120+ participants
-- **500+** — Data Structures & Algorithms problems solved
+> **Problem** — Autonomous agents can execute destructive database operations with no understanding of their blast radius, reversibility, or historical precedent.
+>
+> **Solution** — An inline MCP Agent Runtime that intercepts tool calls, analyzes consequences, retrieves historical context, simulates risky mutations, and routes high-risk actions through human approval.
 
-## EXPERIENCE
+- 🧯 **MCP proxy** — intercepts JSON-RPC tool calls and applies deterministic risk & policy gates *before* execution.
+- 🤖 **Multi-agent safety stack** — 3-agent LangGraph orchestration, **6 permission-scoped MCP servers**, PostgreSQL/pgvector memory, transaction sandboxing, audit logging, and async approval workflows.
+- ✅ **Impact** — validated **13 end-to-end execution workflows** (auto-execution, HITL review, permanent ops, constrained re-analysis) across a **680+ test regression suite**.
 
-**MINISTRY OF ELECTRONICS & INFORMATION TECHNOLOGY**  
-`Project Intern` · `Jul 2025 — Sep 2025`
+![MCP](https://img.shields.io/badge/-MCP-000000?style=flat-square)
+![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL%2Fpgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white)
 
-## EDUCATION
+<br/>
 
-**Maharaja Agrasen Institute of Technology, Delhi**  
-`B.Tech` · Electronics Engineering · VLSI Design & Technology · `2023 — 2027`
+### 🧠 &nbsp; InferaCordon — Dynamic Compute & Cost Control Plane for Reasoning Models
 
-Relevant coursework: Machine Learning · Probability & Statistics · Linear Algebra · Signals & Systems
+<sub>`AI Platform` · `LLMOps` · `Inference Optimization` · `Cost Engineering` · `Guardrails` · `Model Routing`</sub>
 
-<details><summary>DSA / ENGINEERING SIGNAL</summary>
+[![Live Demo](https://img.shields.io/badge/▶%20Live%20Demo-F59E0B?style=for-the-badge)](#)&nbsp;[![GitHub](https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white)](#)
 
-`500+ DSA PROBLEMS SOLVED`
+> **Problem** — Reasoning models burn excessive hidden reasoning tokens, inflating inference cost and latency with no fine-grained, per-request compute control.
+>
+> **Solution** — A governed AI inference control plane that scores request complexity, assigns compute budgets, routes to the right model, and escalates failed verification to higher budgets.
 
-Competitive programming and problem-solving links are available below.
+- 🎚️ **Budget routing** — a complexity scorer with **4 budget classes** mapped to model selection and reasoning-token limits.
+- 🔐 **Inference & governance** — semantic caching and **vLLM token enforcement** with guardrails, verification evals, W3C tracing, cost attribution, and audit logging.
+- 🎯 **Impact** — a **500-sample evaluation harness across 5 datasets and 6 inference baselines** measuring reasoning-token efficiency, cost per correct answer, quality, latency, and fallback behavior.
 
-</details>
+![Python](https://img.shields.io/badge/-Python-3670A0?style=flat-square&logo=python&logoColor=white)
+![vLLM](https://img.shields.io/badge/-vLLM-1F6FEB?style=flat-square)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/-OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+![Guardrails](https://img.shields.io/badge/-Guardrails-7C3AED?style=flat-square)
 
-## OPEN TO CONVERSATIONS ABOUT
+---
 
-`LLM SYSTEMS` · `INFERENCE INFRASTRUCTURE` · `AI BACKENDS` · `ML SYSTEMS`
+<!--
+  OPTIONAL — GitHub stats. Uncomment and replace `your-username`
+  once you're happy to show them.
 
-LinkedIn · GitHub · LeetCode · Codeforces · Email
+<div align="center">
 
-<p align="center"><img src="./assets/systems/telemetry.svg" width="100%" alt="AI infrastructure telemetry signal showing nominal engineering focus" /></p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&hide_border=true&theme=tokyonight&icon_color=8B5CF6&title_color=8B5CF6" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&hide_border=true&theme=tokyonight&title_color=8B5CF6" />
 
-<p align="center"><strong>BUILD SYSTEMS. MEASURE EVERYTHING. SHIP INTELLIGENTLY.</strong><br><sub>SYSTEM // HARDIK_GUPTA · END OF TRANSMISSION</sub></p>
+</div>
+-->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
+
+<sub><code>designed & maintained by Hardik Gupta · built for production AI</code></sub>
+
+</div>
